@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bill Of Quantity</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="top-bar">
+            <h1>
+                <img src="../Gambar/Jaya Group.png" width="20">
+                MARKETING & ESTIMASI
+            </h1>
+        </div>
+
+        <nav class="menu-bar">
+            <ul>
+                <li><a href="marketing.html">Home</a></li>
+                <li><a href="#">Tender</a></li>
+                <li><a href="#">Report</a></li>
+                <li><a href="../index.html">Logout</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="content">
+
+        <h2>Bill Of Quantity</h2>
+
+        <!-- Informasi Proyek -->
+        <div class="card">
+
+            <table>
+                <tr>
+                    <td width="200"><strong>Nama Proyek</strong></td>
+                    <td>Pembangunan Rumah Sakit Payung Medika</td>
+                </tr>
+
+                <tr>
+                    <td><strong>Customer</strong></td>
+                    <td>PT Payung Farmasi</td>
+                </tr>
+
+                <tr>
+                    <td><strong>Kode BOQ</strong></td>
+                    <td>BQ00001</td>
+                </tr>
+
+                <tr>
+                    <td><strong>Tanggal BOQ</strong></td>
+                    <td>17 Nov 2025</td>
+                </tr>
+            </table>
+
+        </div>
+
+        <!-- Tombol -->
+        <div class="card">
+
+            <button onclick="window.location.href='master-ahs.html'">
+                Tambah Data
+            </button>
+
+            <button>
+                Save
+            </button>
+
+        </div>
+
+        <!-- Tabel BOQ -->
+        <div class="card">
+
+            <table>
+
+                <thead>
+
+                    <tr>
+                        <th>No</th>
+                        <th>Nama AHS</th>
+                        <th>Satuan</th>
+                        <th>Qty</th>
+                        <th>Harga Jual</th>
+                        <th>Total Kontrak</th>
+                        <th>Total Estimasi</th>
+                        <th>Deviasi</th>
+                        <th>Margin (%)</th>
+                        <th>Aksi</th>
+                    </tr>
+
+                </thead>
+
+                <tbody>
+
+                    <tr>
+
+                        <td>1</td>
+
+                        <td>
+                            PCA 500 - 9 BP
+                        </td>
+
+                        <td>TON</td>
+
+                        <td>10</td>
+
+                        <td>
+                            Rp 1.210.539
+                        </td>
+
+                        <td>
+                            Rp 12.105.390
+                        </td>
+
+                        <td>
+                            Rp 10.500.000
+                        </td>
+
+                        <td>
+                            Rp 1.605.390
+                        </td>
+
+                        <td>
+                            15%
+                        </td>
+
+                        <td>
+
+                            <button onclick="window.location.href='kalkulasi.html'">
+                                Edit
+                            </button>
+                            <button>
+                                Hapus
+                            </button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>
+                            PCA 500 - 6 UP
+                        </td>
+                        <td>TON</td>
+                        <td>5</td>
+                        <td>
+                            Rp 1.407.419
+                        </td>
+                        <td>
+                            Rp 7.037.095
+                        </td>
+                        <td>
+                            Rp 6.200.000
+                        </td>
+                        <td>
+                            Rp 837.095
+                        </td>
+                        <td>
+                            13%
+                        </td>
+                        <td>
+                            <button onclick="window.location.href='kalkulasi.html'">
+                                Edit
+                            </button>
+                            <button>
+                                Hapus
+                            </button>
+                        </td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <th colspan="5">
+                            TOTAL
+                        </th>
+                        <th>
+                            Rp 19.142.485
+                        </th>
+                        <th>
+                            Rp 16.700.000
+                        </th>
+                        <th>
+                            Rp 2.442.485
+                        </th>
+                        <th>
+                            14%
+                        </th>
+                        <th>
+                            <button onclick="window.location.href='sph.html'">
+                                ➡️
+                            </button>
+                        </th>
+                    </tr>
+                </tfoot>
+            </table>
+        </div>
+    </div>
+</body>
+
+</html>

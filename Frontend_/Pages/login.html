@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+      display: flex;
+      flex-direction: column;   /* susun logo + box ke bawah */
+      align-items: center;      /* center horizontal */
+      justify-content: center;  /* center vertical */
+      height: 100vh;
+    }
+    .login-logo {
+      margin-bottom: 20px;      /* jarak logo ke box */
+      text-align: center;
+    }
+    .login-logo img {
+      width: 200px;
+    }
+    .login-box {
+      width: 350px;
+      background: #fff;
+      border-radius: 10px;
+      box-shadow: 0px 0px 5px rgba(0,0,0,0.2);
+      padding: 20px;
+      opacity: 0;
+      animation: fadeIn 1s ease-in-out forwards;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+    .form-group {
+      margin-bottom: 15px;
+      display: flex;
+      align-items: center;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      overflow: hidden;
+    }
+    .form-group input {
+      flex: 1;
+      padding: 10px;
+      border: none;
+      outline: none;
+    }
+    .form-group span {
+      background: #eee;
+      padding: 10px;
+      color: #555;
+      cursor: pointer;
+    }
+    .btn {
+      width: 100%;
+      padding: 10px;
+      background: red;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    .btn:hover {
+      background: darkred;
+    }
+    .login-footer {
+      text-align: center;
+      color: grey;
+      margin-top: 15px;
+      font-size: 12px;
+    }
+  </style>
+</head>
+<body>
+  <!-- Logo di luar box -->
+  <div class="login-logo">
+    <img src="../Gambar/logo.png">
+  </div>
+  <!-- Box login -->
+  <div class="login-box">
+    <form onsubmit="redirectToDashboard(event)">
+      <div class="form-group">
+        <input type="text" placeholder="Username" required>
+        <span>👤</span>
+      </div>
+      <div class="form-group">
+        <input type="password" id="password" placeholder="Password" required>
+        <span onclick="togglePassword()">🔒</span>
+      </div>
+      <button type="submit" class="btn">Login</button>
+    </form>
+    <div class="login-footer">
+    </div>
+  </div>
+
+  <script>
+    function togglePassword(){
+      const pwd = document.getElementById('password');
+      pwd.type = pwd.type === 'password' ? 'text' : 'password';
+    }
+    function redirectToDashboard(e){
+      e.preventDefault();
+      window.location.href = "../Pages/dashboard.html"; // arahkan ke dashboard
+    }
+  </script>
+</body>
+</html>

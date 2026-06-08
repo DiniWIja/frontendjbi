@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BOQ Project</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+<header>
+    <div class="top-bar">
+        <h1>
+            <img src="../Gambar/Jaya Group.png" width="20">
+            MARKETING & ESTIMASI
+        </h1>
+    </div>
+
+    <nav class="menu-bar">
+        <ul>
+            <li><a href="marketing.html">Home</a></li>
+            <li><a href="#">Tender</a></li>
+            <li><a href="#">Report</a></li>
+            <li><a href="../index.html">Logout</a></li>
+        </ul>
+    </nav>
+</header>
+
+<div class="content">
+
+    <!-- Informasi Proyek -->
+    <div class="card">
+
+        <h2>Bill Of Quantity</h2>
+
+        <p>
+            <strong>Nama Proyek :</strong>
+            Pembangunan Rumah Sakit Payung Medika
+        </p>
+
+        <p>
+            <strong>Customer :</strong>
+            PT Payung Farmasi
+        </p>
+
+        <br>
+
+        <button onclick="openModal()">
+            Tambah Data
+        </button>
+
+        <button>
+            Upload File
+        </button>
+
+        <button>
+            Recalculate
+        </button>
+
+    </div>
+
+    <br>
+
+    <!-- Tabel BOQ -->
+    <div class="card">
+
+        <h3>Data BOQ</h3>
+
+        <table id="tabelBOQ">
+
+            <thead>
+                <tr>
+                    <th>Kode</th>
+                    <th>Produk</th>
+                    <th>Satuan</th>
+                    <th>Volume</th>
+                    <th>Harga</th>
+                    <th>Total</th>
+                </tr>
+            </thead>
+
+            <tbody>
+
+            </tbody>
+
+        </table>
+
+        <br>
+
+        <div style="text-align:right;">
+
+            <button
+                id="btnNext"
+                enabled
+                onclick="window.location.href='sph.html'">
+                ➡️ Next
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- Modal -->
+<div id="modalTambah" class="modal">
+
+    <div class="modal-content">
+
+        <div class="modal-header">
+
+            <h3>Master Analisa Harga Satuan</h3>
+
+            <button onclick="closeModal()">
+                ✖
+            </button>
+
+        </div>
+
+        <div class="content">
+
+            <input type="text" placeholder="Cari Produk">
+            <button>Cari</button>
+
+            <br><br>
+
+            <table>
+
+                <thead>
+                    <tr>
+                        <th>Action</th>
+                        <th>Kode AHS</th>
+                        <th>Nama Analisa Harga Satuan</th>
+                        <th>Sub Produk</th>
+                        <th>Satuan</th>
+                        <th>Harga</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+
+                        <td>
+
+                            <button onclick="pilihAHS(
+                            '3230-00001',
+                            'PC SPUN PILE D800',
+                            'TON',
+                            300000)">
+                                Pilih
+                            </button>
+
+                            <br><br>
+
+                            <button
+                                onclick="window.location.href='kalkulasi.html'">
+                                Edit
+                            </button>
+
+                        </td>
+
+                        <td>3230-00001</td>
+                        <td>PC SPUN PILE D800</td>
+                        <td>Cross Shoe D800</td>
+                        <td>TON</td>
+                        <td>300.000</td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>
+
+                            <button onclick="pilihAHS(
+                            '3230-00002',
+                            'PCA 250 - 4 BP',
+                            'TON',
+                            250000)">
+                                Pilih
+                            </button>
+
+                            <br><br>
+
+                            <button
+                                onclick="window.location.href='kalkulasi.html'">
+                                Edit
+                            </button>
+
+                        </td>
+
+                        <td>3230-00002</td>
+                        <td>PCA 250 - 4 BP</td>
+                        <td>PCA 250</td>
+                        <td>TON</td>
+                        <td>250.000</td>
+
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script>
+
+function openModal() {
+    document.getElementById("modalTambah").style.display = "block";
+}
+
+function closeModal() {
+    document.getElementById("modalTambah").style.display = "none";
+}
+
+function pilihAHS(kode, nama, satuan, harga) {
+
+    let tbody =
+        document.querySelector("#tabelBOQ tbody");
+
+    let row = `
+        <tr>
+            <td>${kode}</td>
+            <td>${nama}</td>
+            <td>${satuan}</td>
+            <td>1</td>
+            <td>${harga.toLocaleString('id-ID')}</td>
+            <td>${harga.toLocaleString('id-ID')}</td>
+        </tr>
+    `;
+
+    tbody.innerHTML += row;
+
+    // aktifkan tombol next
+    document.getElementById("btnNext").disabled = false;
+
+    closeModal();
+}
+
+window.onclick = function(event){
+
+    const modal =
+        document.getElementById("modalTambah");
+
+    if(event.target == modal){
+        closeModal();
+    }
+
+}
+
+</script>
+
+</body>
+
+</html>

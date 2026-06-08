@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Form SPH - Marketing & Estimasi</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <header>
+    <div class="top-bar">
+      <h1><img src="../Gambar/Jaya Group.png" width="20"> PORTAL</h1>
+      <link rel="stylesheet" href="../Pages/Dashboard.html">
+
+    </div>
+    <nav class="menu-bar">
+      <ul>
+        <li><a href="marketing.html">Marketing</a></li>
+        <li><a href="tender.html">Tender</a></li>
+        <li><a href="analisa.html">Analisa Harga Satuan</a></li>
+        <li><a href="bq.html">Bill of Quantity</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="content">
+    <h2>SPH📃</h2>
+
+    <form class="card">
+      <label>Nomor SPH:</label>
+      <input type="text" value="000561/JBI-TSR/PH/IX/2025"><br><br>
+
+      <label>No SPH Lama:</label>
+      <input type="text"><br><br>
+
+      <label>Tanggal:</label>
+      <input type="date" value="2025-11-07"><br><br>
+
+      <label>Proyek:</label>
+      <input type="text" value=""><br><br>
+
+      <label>Customer:</label>
+      <input type="text" value=""><br><br>
+
+      <label>Uang Muka:</label>
+      <input type="text" value="30%"><br><br>
+
+      <label>Resep:</label>
+      <textarea rows="5">
+Pembayaran progress pertama sebesar 30% dikurangi uang muka progress...
+      </textarea><br><br>
+
+      <label>Type Pengiriman:</label>
+      <input type="text" value="FOT (Franco on Truck)"><br><br>
+
+      <label>Lokasi Proyek:</label>
+      <input type="text" value="Palembang"><br><br>
+
+      <label>Masa Berlaku SPH Produk:</label>
+      <input type="text" value="14 Hari"><br><br>
+
+      <label>Masa Berlaku SPH Pemasangan:</label>
+      <input type="text" value="0 Hari"><br><br>
+
+      <label>Simulasi Cash Flow:</label>
+      <input type="file"><br><br>
+
+      <label>File Pendukung:</label>
+      <input type="file"><br><br>
+
+      <h3>PIC Konsumen</h3>
+      <label>Nama:</label>
+      <input type="text" value=""><br><br>
+      <label>Email:</label>
+      <input type="email"><br><br>
+      <label>Jabatan:</label>
+      <input type="text"><br><br>
+      <label>Telp:</label>
+      <input type="text" value=""><br><br>
+
+      <h3>Penandatangan SPH</h3>
+      <label>Nama:</label>
+      <input type="text" value=""><br><br>
+
+      <label>PPN:</label>
+      <input type="text" value="11%"><br><br>
+      <label>Include / Exclude:</label>
+      <input type="radio" name="ppn" value="include"> Include
+      <input type="radio" name="ppn" value="exclude"> Exclude<br><br>
+
+      <label>Note:</label>
+      <textarea rows="3"></textarea><br><br>
+
+      <label>Ketentuan Tambahan:</label>
+      <textarea rows="3"></textarea><br><br>
+
+      <button type="submit">Simpan</button>
+      <button type="reset">Batal</button>
+      <button type="button"onclick="window.open('preview.html')">Preview SPH</button>
+    </form>
+  </div>
+  <script>
+function simpanSPH(event){
+    event.preventDefault();
+
+    alert("Data SPH berhasil disimpan!");
+
+    // nanti kalau sudah ada backend bisa diganti
+    console.log("Data berhasil dikirim");
+}
+</script>
+</body>
+</html>

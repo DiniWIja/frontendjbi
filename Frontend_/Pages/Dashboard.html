@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Dashboard SIMPRO</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <header>
+    <!-- Bar atas -->
+    <div class="top-bar">
+      <h1><img src="../Gambar/Jaya Group.png" width="30"> PORTAL</h1>
+    </div>
+
+    <!-- Bar bawah -->
+    <nav class="menu-bar">
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">E-book</a></li>
+        <li><a href="#">SOP</a></li>
+        <li>
+          <a href="#">SIM Corporate</a>
+          <ul class="dropdown-content">
+            <li><a href="#">Sistem Akuntansi</a></li>
+            <li><a href="#">Sistem Arsip ISO</a></li>
+            <li><a href="marketing.html">Sistem Marketing & Estimasi</a></li>
+            <li><a href="#">Sistem Produksi</a></li>
+          </ul>
+        </li>
+        <li><a href="#">Profile</a></li>
+        <li><a href="login.html">Logout</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="content">
+    <!-- Chart sejajar -->
+    <div class="chart-row">
+      <div class="card">
+        <h2>PEROLEHAN</h2>
+        <canvas id="perolehan"></canvas>
+      </div>
+      <div class="card">
+        <h2>PRODUKSI</h2>
+        <canvas id="produksi"></canvas>
+      </div>
+      <div class="card">
+        <h2>SALES</h2>
+        <canvas id="sales"></canvas>
+      </div>
+    </div>
+
+    <!-- Dua kolom tabel -->
+    <div class="table-row">
+      <div class="card">
+        <h2>PEROLEHAN TERBESAR</h2>
+        <table>
+          <tr><th>Customer</th><th>Nilai</th></tr>
+          <tr><td>PT. Beton Jaya</td><td>Rp 500.000.000</td></tr>
+          <tr><td>CV. Konstruksi Mandiri</td><td>Rp 300.000.000</td></tr>
+        </table>
+      </div>
+      <br>
+      <div class="card">
+        <h2>TOP CUSTOMER</h2>
+        <table>
+          <tr><th>Customer</th><th>Banyak Barang</th></tr>
+          <tr><td>PT. Beton Jaya</td><td>50 Ton</td></tr>
+          <tr><td>CV. Konstruksi Mandiri</td><td>25 Ton</td></tr>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function drawLineChart(canvasId, data, color) {
+      const canvas = document.getElementById(canvasId);
+      const ctx = canvas.getContext('2d');
+      ctx.beginPath();
+      ctx.strokeStyle = color;
+      ctx.lineWidth = 3;
+      ctx.moveTo(20, canvas.height - data[0]);
+      for(let i=1; i<data.length; i++){
+        ctx.lineTo(20 + i*50, canvas.height - data[i]);
+      }
+      ctx.stroke();
+    }
+
+    drawLineChart('perolehan', [20, 60, 40, 80, 100], 'red');
+    drawLineChart('produksi', [30, 50, 70, 40, 90], 'blue');
+    drawLineChart('sales', [10, 50, 80, 40, 90], 'green');
+  </script>
+</body>
+</html>

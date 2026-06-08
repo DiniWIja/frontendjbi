@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Preview SPH</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+
+    <style>
+        .sph-preview {
+            background: white;
+            padding: 40px;
+        }
+
+        .sph-header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .sph-header img {
+            width: 80px;
+        }
+
+        .sph-info {
+            margin-bottom: 20px;
+        }
+
+        .sph-info p {
+            margin: 5px 0;
+        }
+
+        .signature {
+            margin-top: 80px;
+            text-align: right;
+        }
+
+        @media print {
+
+            .menu-bar,
+            .top-bar,
+            .btn-area {
+                display: none;
+            }
+
+            body {
+                background: white;
+            }
+
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <header>
+
+        <div class="top-bar">
+            <h1>
+                <img src="../Gambar/Jaya Group.png" width="20">
+                MARKETING & ESTIMASI
+            </h1>
+        </div>
+
+    </header>
+
+    <div class="content">
+
+        <div class="card sph-preview">
+
+            <div class="sph-header">
+
+                <img src="../Gambar/Jaya Group.png">
+
+                <h2>
+                    SURAT PENAWARAN HARGA
+                </h2>
+
+            </div>
+
+            <div class="sph-info">
+
+                <p>
+                    <strong>No SPH :</strong>
+                    000561/JBI-TSR/PH/IX/2025
+                </p>
+
+                <p>
+                    <strong>Tanggal :</strong>
+                    07 November 2025
+                </p>
+
+                <p>
+                    <strong>Customer :</strong>
+                    PT Payung Farmasi
+                </p>
+
+                <p>
+                    <strong>Proyek :</strong>
+                    Pembangunan Rumah Sakit Payung Medika
+                </p>
+
+            </div>
+
+            <br>
+
+            <table>
+
+                <thead>
+                    <tr>
+                        <th>No</th>
+                        <th>Produk</th>
+                        <th>Satuan</th>
+                        <th>Qty</th>
+                        <th>Harga</th>
+                        <th>Total</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>1</td>
+                        <td>PC SPUN PILE D800</td>
+                        <td>TON</td>
+                        <td>10</td>
+                        <td>300.000</td>
+                        <td>3.000.000</td>
+                    </tr>
+
+                    <tr>
+                        <td>2</td>
+                        <td>PCA 250 - 4 BP</td>
+                        <td>TON</td>
+                        <td>5</td>
+                        <td>250.000</td>
+                        <td>1.250.000</td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+            <br>
+
+            <h3 style="text-align:right;">
+                Grand Total : Rp 4.250.000
+            </h3>
+
+            <br><br>
+
+            <p>
+                Demikian penawaran harga ini kami sampaikan.
+                Atas perhatian dan kerja samanya kami ucapkan terima kasih.
+            </p>
+
+            <div class="signature">
+
+                <p>
+                    Hormat Kami,
+                </p>
+
+                <br><br><br>
+
+                <strong>
+                    Manager Marketing
+                </strong>
+
+            </div>
+
+        </div>
+
+        <br>
+
+        <div class="btn-area">
+
+            <button onclick="window.print()">
+                🖨️ Print PDF
+            </button>
+
+            <button onclick="history.back()">
+                ← Kembali
+            </button>
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>
